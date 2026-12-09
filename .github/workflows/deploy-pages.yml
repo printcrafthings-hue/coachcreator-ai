@@ -18,6 +18,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check app syntax and required features
+        run: node tests/smoke.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
