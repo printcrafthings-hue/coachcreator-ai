@@ -10,7 +10,7 @@ for (const [label, pattern] of [
   ['email login', 'signInWithPassword'],
   ['save brand', 'Save brand'],
   ['brand color selection', 'data-palette'],
-  ['assessment choices', 'type="checkbox"'],
+  ['assessment choices', "multi?'checkbox':'radio'"],
   ['Groq Edge function call', "functions.invoke('coachcreator-ai'"],
   ['review status controls', 'needs_revision'],
   ['AI live diagnostic button', 'testGroq'],
